@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TastyRock is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tastyrock.com
+TastyRock Inc. operates a free public JSON price API for Counter‑Strike 2 Steam items, providing daily price history and seller asks without requiring an API key. The marketplace lets players buy and sell items using card or crypto, with payments held until trades are verified on Steam.
+
+**Areas:** Marketplace · Steam · P2P · Music · Recording
+
+## TastyRock on APIs.io
+
+Everything profiled for TastyRock is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tastyrock/](https://apis.io/providers/tastyrock/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [TastyRock Items API](https://apis.io/apis/tastyrock/tastyrock-items-api/) — Items and prices. Every item the Steam Community Market lists for the games we track: CS2, Dota 2, TF2, Rust, Steam trading cards, backgrounds, emoticons…
+- [TastyRock Market API](https://apis.io/apis/tastyrock/tastyrock-market-api/) — Market reports and more. Monthly Steam market reports, the seller race and the current seller fees.
+- [TastyRock Stores API](https://apis.io/apis/tastyrock/tastyrock-stores-api/) — Stores and items on sale. Live P2P stores on TastyRock: what each seller has, how they are rated and their recent verified deals.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TastyRock Agentic Access](https://apis.io/agentic-access/tastyrock/tastyrock-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tastyrock Context](https://apis.io/jsonld/tastyrock/tastyrock-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TastyRock API Rules](https://apis.io/rules/tastyrock/tastyrock-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TastyRock Authentication](https://apis.io/security/tastyrock/tastyrock-authentication/)
+- [TastyRock Domain Security](https://apis.io/security/tastyrock/tastyrock-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tastyrock.com)
+- [Documentation](https://tastyrock.com/projects/marketplace/api)
+- [Terms of service](https://tastyrock.com/legal/terms)
+- [Privacy policy](https://tastyrock.com/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 56.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 17.0 |
+
+**Agent readiness 38.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tastyrock/](https://apis.io/providers/tastyrock/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TastyRock: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tastyrock/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
